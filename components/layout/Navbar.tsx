@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useState, useCallback } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { usePathname } from "next/navigation";
-import { Menu, X } from "lucide-react";
 import { navLinks } from "@/lib/data";
-import { scrollToSection, cn } from "@/lib/utils";
+import { cn, scrollToSection } from "@/lib/utils";
+import { AnimatePresence, motion } from "framer-motion";
+import { Menu, X } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { useCallback, useEffect, useState } from "react";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -103,7 +103,7 @@ export default function Navbar() {
             }}
             className="text-lg font-bold tracking-tight text-white"
           >
-            PoRtO'S<span className="text-primary">.</span>
+            PoRto<span className="text-primary">.</span>
           </a>
 
           <ul className="hidden md:flex items-center gap-1">
