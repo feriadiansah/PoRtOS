@@ -1,10 +1,10 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { Download, Github, Linkedin, Mail, ArrowDown } from "lucide-react";
 import LanyardCard from "@/components/ui/LanyardCard";
 import { profile } from "@/lib/data";
-import { scrollToSection, EASE } from "@/lib/utils";
+import { EASE, scrollToSection } from "@/lib/utils";
+import { motion } from "framer-motion";
+import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react";
 
 // Local, faster entrance timing so the whole sequence finishes before the
 // loading screen begins fading out (~1.1s), avoiding the two transitions
@@ -100,16 +100,17 @@ export default function Hero() {
               LinkedIn
             </motion.a>
 
-            <motion.button
-              type="button"
-              onClick={() => scrollToSection("#contact")}
+           <motion.a
+              href="https://wa.me/6283874135884"
+              target="_blank"
+              rel="noreferrer"
               whileHover={{ scale: 1.04, y: -2 }}
               whileTap={{ scale: 0.96 }}
-              className="btn-ghost"
+              className="btn-ghost flex items-center justify-center gap-2"
             >
               <Mail size={16} />
               Contact Me
-            </motion.button>
+            </motion.a>
           </motion.div>
         </motion.div>
         </div>

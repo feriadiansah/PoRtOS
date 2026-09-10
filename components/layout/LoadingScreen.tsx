@@ -1,7 +1,7 @@
 "use client";
 
+import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 
 export default function LoadingScreen() {
   const [loading, setLoading] = useState(true);
@@ -27,7 +27,7 @@ export default function LoadingScreen() {
               transition={{ duration: 0.5 }}
               className="text-2xl font-bold tracking-tight text-white"
             >
-              Davin<span className="text-primary">.</span>
+              PoRtO'S<span className="text-primary">.</span>
             </motion.span>
             <div className="h-[3px] w-40 overflow-hidden rounded-full bg-white/10">
               <motion.div

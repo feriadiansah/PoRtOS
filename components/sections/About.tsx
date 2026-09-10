@@ -61,7 +61,7 @@ export default function About() {
                     {profile.university}
                   </p>
                   <p className="text-xs text-text-secondary">
-                    Information Systems &middot; {profile.start}
+                    Informatics &middot; {profile.start}
                   </p>
                 </div>
               </div>
