@@ -38,25 +38,30 @@ export const skills: Skill[] = [
   { name: "Tailwind CSS", category: "Frontend" },
   { name: "React", category: "Frontend" },
   { name: "Next.js", category: "Frontend" },
+  { name: "Three.js", category: "Frontend" },
   // Mobile
   { name: "Flutter", category: "Mobile" },
   // Backend
   { name: "Node.js", category: "Backend" },
   { name: "Express", category: "Backend" },
+  { name: "Laravel", category: "Backend" },
   // Database
   { name: "MySQL", category: "Database" },
+  { name: "PostgreSQL", category: "Database" },
   { name: "Supabase", category: "Database" },
   { name: "Firebase", category: "Database" },
   // Tools
   { name: "Git", category: "Tools" },
   { name: "GitHub", category: "Tools" },
   { name: "VS Code", category: "Tools" },
+  { name: "Blender", category: "Tools" },
   { name: "Figma", category: "Tools" },
   { name: "XAMPP", category: "Tools" },
   { name: "Wokwi", category: "Tools" },
   // AI
   { name: "Artificial Intelligence Basic", category: "AI" },
   { name: "Prompt Engineering", category: "AI" },
+  { name: "AI Coding & MCP Workflow", category: "AI" },
 ];
 
 export const skillCategories = [
@@ -70,6 +75,60 @@ export const skillCategories = [
 ] as const;
 
 export const projects: Project[] = [
+  {
+    slug: "salon-muslimah-shafwah-3d",
+    name: "Salon Muslimah Shafwah 3D",
+    description:
+      "Website reservasi interaktif 3D berbasis React, Three.js, dan Blender yang memungkinkan pelanggan menjelajahi ruang salon secara virtual, membuka pintu ruang spa, mengisi buku reservasi animasi terintegrasi REST API, mencetak tiket reservasi, hingga bertanya langsung ke karakter 3D Kak Admin.",
+    category: "3D Interactive Web / Full-Stack",
+    tech: ["React", "Three.js", "Blender", "REST API", "Vite"],
+    github: "https://github.com/Salon-Muslimah-Shafwah",
+    demo: "https://salon-shafwah.vercel.app",
+    thumbnail: "/images/shafwa_1.png",
+    detail: {
+      overview:
+        "Salon Muslimah Shafwah 3D adalah aplikasi web reservasi interaktif 3D yang dirancang untuk menghadirkan pengalaman kunjungan salon muslimah secara virtual langsung di browser desktop maupun mobile.",
+      problem:
+        "Website reservasi salon konvensional umumnya bersifat statis sehingga calon pelanggan sulit membayangkan suasana ruangan, privasi area spa, serta daftar layanan dan ketersediaan jadwal secara menarik dan interaktif.",
+      solution:
+        "Membangun ruang salon 3D lengkap (area resepsionis, kursi rias, kursi keramas, dan ruang spa privat berpintu interaktif) di Blender lalu mengoptimalkannya untuk WebGL dengan Three.js dan React, lengkap dengan buku reservasi 3D, integrasi REST API jadwal/layanan, cetak tiket, serta asisten virtual 3D.",
+      features: [
+        "Eksplorasi ruangan 3D interaktif dengan kontrol WASD (desktop) dan Touch D-Pad (mobile) serta sistem kolisi dua ruangan",
+        "Pintu ruang spa privat interaktif yang dapat dibuka-tutup saat diklik",
+        "Buku reservasi interaktif terintegrasi REST API (daftar layanan, harga, stylist, dan slot jadwal real-time) + fitur cetak tiket & konfirmasi WhatsApp",
+        "Karakter 3D animasi Kak Admin (TRELLIS + Mixamo retargeting) dengan fitur tanya-jawab layanan",
+        "Optimasi performa khusus perangkat mobile (Draco compression, WebP texture 512px, mesh merging, dan Mode Ringan)",
+        "Dukungan PWA (Progressive Web App) dan pencahayaan otomatis yang hangat dan bersih",
+      ],
+      stack: [
+        "React",
+        "Three.js",
+        "React Three Fiber",
+        "Blender",
+        "Vite",
+        "REST API",
+        "Vercel",
+      ],
+      process: [
+        "Merancang tata letak interior salon 3D, logo, dan pencahayaan hangat di Blender",
+        "Mengoptimalkan aset .glb dengan penggabungan mesh, kompresi Draco, dan tekstur WebP agar ringan di HP",
+        "Membangun antarmuka interaktif React + Three.js beserta kontrol navigasi kamera, kolisi, dan interaksi klik objek",
+        "Mengintegrasikan buku reservasi dan chatbot asisten dengan endpoint REST API backend tim",
+        "Melakukan optimasi mobile responsiveness, mode ringan, dan deployment production ke Vercel",
+      ],
+      challenges: [
+        "Menekan ukuran aset 3D dan jumlah draw calls agar tetap berjalan mulus di laptop tanpa GPU dedicated maupun HP berspesifikasi rendah",
+        "Menjaga konsistensi tekstur dan animasi karakter 3D saat proses retargeting dari Mixamo ke format GLB",
+        "Menangani fallback reservasi dan cetak tiket secara mulus saat terjadi pembatasan CORS/Origin di sisi server",
+      ],
+      gallery: [
+        "/images/shafwa_2.png",
+        "/images/shafwa_3.png",
+      ],
+      result:
+        "Berhasil diluncurkan secara live di Vercel dengan ukuran aset 3D ~1 MB yang ringan diakses dari berbagai perangkat, menghadirkan pengalaman reservasi salon 3D yang unik, responsif, dan siap digunakan untuk presentasi capstone.",
+    },
+  },
   {
     slug: "smart-gadai-pegadaian",
     name: "Smart Gadai (Sistem Penagihan Digital)",
