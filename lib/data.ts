@@ -8,7 +8,7 @@ export const profile = {
   start: "2023 - Present",
   background: "SMK Pelita Nusantara",
   major: "Rekayasa Perangkat Lunak",
-  email: "feriadiansah13@gmail.com",
+  email: "feriadiansah25@gmail.com",
   github: "https://github.com/feriadiansah",
   linkedin: "https://www.linkedin.com/in/feri-adiansah-68581b280/",
   cvUrl: "/cv/cv-feri adiansah.pdf",
