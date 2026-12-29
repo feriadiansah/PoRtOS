@@ -65,53 +65,53 @@ export default function Hero() {
               variants={heroItem}
               className="mt-9 flex flex-wrap items-center justify-center gap-3 lg:justify-start"
             >
-            <motion.a
-              href={profile.cvUrl}
-              download
-              whileHover={{ scale: 1.04, y: -2 }}
-              whileTap={{ scale: 0.96 }}
-              className="btn-primary"
-            >
-              <Download size={16} />
-              Download CV
-            </motion.a>
+              <motion.a
+                href={profile.cvUrl}
+                download="CV_Feri_Adiansah_ID.pdf"
+                whileHover={{ scale: 1.04, y: -2 }}
+                whileTap={{ scale: 0.96 }}
+                className="btn-primary"
+              >
+                <Download size={16} />
+                Download CV
+              </motion.a>
 
-            <motion.a
-              href={profile.github}
-              target="_blank"
-              rel="noreferrer"
-              whileHover={{ scale: 1.04, y: -2 }}
-              whileTap={{ scale: 0.96 }}
-              className="btn-ghost"
-            >
-              <Github size={16} />
-              GitHub
-            </motion.a>
+              <motion.a
+                href={profile.github}
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ scale: 1.04, y: -2 }}
+                whileTap={{ scale: 0.96 }}
+                className="btn-ghost"
+              >
+                <Github size={16} />
+                GitHub
+              </motion.a>
 
-            <motion.a
-              href={profile.linkedin}
-              target="_blank"
-              rel="noreferrer"
-              whileHover={{ scale: 1.04, y: -2 }}
-              whileTap={{ scale: 0.96 }}
-              className="btn-ghost"
-            >
-              <Linkedin size={16} />
-              LinkedIn
-            </motion.a>
+              <motion.a
+                href={profile.linkedin}
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ scale: 1.04, y: -2 }}
+                whileTap={{ scale: 0.96 }}
+                className="btn-ghost"
+              >
+                <Linkedin size={16} />
+                LinkedIn
+              </motion.a>
 
-           <motion.a
-              href="https://wa.me/6283874135884"
-              target="_blank"
-              rel="noreferrer"
-              whileHover={{ scale: 1.04, y: -2 }}
-              whileTap={{ scale: 0.96 }}
-              className="btn-ghost flex items-center justify-center gap-2"
-            >
-              <Mail size={16} />
-              Contact Me
-            </motion.a>
-          </motion.div>
+              <motion.a
+                href="https://wa.me/6283874135884"
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ scale: 1.04, y: -2 }}
+                whileTap={{ scale: 0.96 }}
+                className="btn-ghost flex items-center justify-center gap-2"
+              >
+                <Mail size={16} />
+                Contact Me
+              </motion.a>
+            </motion.div>
         </motion.div>
         </div>
 

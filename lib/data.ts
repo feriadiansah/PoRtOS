@@ -11,7 +11,7 @@ export const profile = {
   email: "feriadiansah25@gmail.com",
   github: "https://github.com/feriadiansah",
   linkedin: "https://www.linkedin.com/in/feri-adiansah-68581b280/",
-  cvUrl: "/cv/cv-feri adiansah.pdf",
+  cvUrl: "/cv/CV_Feri_Adiansah_ID.pdf",
   heroDescription:
     "Mahasiswa Teknik Informatika Universitas Gunadarma dengan latar belakang Informatika yang memiliki minat dalam artificial intelligence, web development, dan teknologi digital.",
   aboutDescription:
@@ -223,7 +223,7 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "esp32-smart-mascot",
+    slug: "iot-smart-watering",
     name: "IoT Smart Watering",
     description:
       "Project IoT berupa sistem penyiraman tanaman otomatis menggunakan NodeMCU, sensor soil moisture, relay, dan terintegrasi dengan dashboard pemantauan berbasis Laravel.",
@@ -280,7 +280,7 @@ export const projects: Project[] = [
 
 export const timeline: TimelineItem[] = [
   {
-    id: "smk-plus pelita nusantara",
+    id: "smk-plus-pelita-nusantara",
     icon: "graduation",
     period: "2020 - 2023",
     title: "Rekayasa Perangkat Lunak",
@@ -352,7 +352,7 @@ export const certificates: Certificate[] = [
     institution: "TBI (The British Institute) & Dicoding",
     year: "2026",
     description:
-      "Menyelesaikan kursus singkat mengenai komunikasi bisnis profesional dalam bahasa Inggris yang diselenggarakan oleh TBI sebagai bagian dari program Coding Camp DBS Foundation, dengan skor kelulusan 76%.",
+      "Menyelesaikan kursus singkat mengenai komunikasi bisnis profesional dalam bahasa Inggris yang diselenggarakan oleh TBI sebagai bagian dari program Coding Camp DBS Foundation.",
     skills: [
       "Business Communication",
       "English Proficiency",
@@ -425,7 +425,6 @@ export const certificates: Certificate[] = [
 export const navLinks = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
-
   { label: "Projects", href: "#projects" },
   { label: "Experience", href: "#journey" },
   { label: "Certificates", href: "#certificates" },
