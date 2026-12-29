@@ -7,22 +7,23 @@ import CustomCursor from "@/components/layout/CustomCursor";
 import PageTransition from "@/components/layout/PageTransition";
 import { profile } from "@/lib/data";
 
-const siteUrl = "https://davinyoga.dev";
+const siteUrl = "https://portofolios-informatic-engineering.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${profile.name} — Information Systems Student & Developer`,
+    default: `${profile.name} — Informatics Engineering Student & Full-Stack Developer`,
     template: `%s | ${profile.name}`,
   },
   description: profile.heroDescription,
   keywords: [
-    "Davin Yoga Ardiyansyah",
-    "Information Systems Student",
-    "UINSA Surabaya",
-    "Web Developer",
-    "Mobile Developer",
-    "Flutter Developer",
+    "Feri Adiansah",
+    "Informatics Engineering Student",
+    "Universitas Gunadarma",
+    "Full-Stack Web Developer",
+    "Laravel Developer",
+    "React Developer",
+    "AI Engineer",
     "Portfolio",
   ],
   authors: [{ name: profile.name, url: siteUrl }],
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "id_ID",
     url: siteUrl,
-    title: `${profile.name} — Information Systems Student & Developer`,
+    title: `${profile.name} — Informatics Engineering Student & Full-Stack Developer`,
     description: profile.heroDescription,
     siteName: profile.name,
     images: [
@@ -45,7 +46,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} — Information Systems Student & Developer`,
+    title: `${profile.name} — Informatics Engineering Student & Full-Stack Developer`,
     description: profile.heroDescription,
     images: ["/images/og-image.svg"],
   },

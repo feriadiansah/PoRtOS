@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://davinyoga.dev/sitemap.xml",
+    sitemap: "https://portofolios-informatic-engineering.vercel.app/sitemap.xml",
   };
 }
